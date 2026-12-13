@@ -1,4 +1,4 @@
-﻿
+// This is not the final code it is just early testing see "RevisedProgram" for final code
 namespace Hangman
 {
     class Program
