@@ -1,0 +1,11 @@
+Using System;
+Using Hangman;
+
+static public namespace HangmanArt
+{
+    static public class ASCIIArt
+    {
+        
+    }
+
+}

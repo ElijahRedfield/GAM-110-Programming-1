@@ -1,0 +1,15 @@
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\bin\Debug\net10.0\Insult Generator.exe
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\bin\Debug\net10.0\Insult Generator.deps.json
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\bin\Debug\net10.0\Insult Generator.runtimeconfig.json
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\bin\Debug\net10.0\Insult Generator.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\bin\Debug\net10.0\Insult Generator.pdb
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\Insult Generator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\Insult Generator.AssemblyInfoInputs.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\Insult Generator.AssemblyInfo.cs
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\Insult Generator.csproj.CoreCompileInputs.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\Insult Generator.sourcelink.json
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\Insult Generator.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\refint\Insult Generator.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\Insult Generator.pdb
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\Insult Generator.genruntimeconfig.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Insult Generator\Insult Generator\obj\Debug\net10.0\ref\Insult Generator.dll

@@ -1,0 +1,15 @@
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\bin\Debug\net10.0\Hangman.exe
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\bin\Debug\net10.0\Hangman.deps.json
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\bin\Debug\net10.0\Hangman.runtimeconfig.json
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\bin\Debug\net10.0\Hangman.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\bin\Debug\net10.0\Hangman.pdb
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\Hangman.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\Hangman.AssemblyInfoInputs.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\Hangman.AssemblyInfo.cs
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\Hangman.csproj.CoreCompileInputs.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\Hangman.sourcelink.json
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\Hangman.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\refint\Hangman.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\Hangman.pdb
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\Hangman.genruntimeconfig.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Hangman\Hangman\obj\Debug\net10.0\ref\Hangman.dll
