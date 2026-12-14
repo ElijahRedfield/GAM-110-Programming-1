@@ -1,0 +1,28 @@
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\bin\Debug\net8.0\Scoreboard.exe
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\bin\Debug\net8.0\Scoreboard.deps.json
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\bin\Debug\net8.0\Scoreboard.runtimeconfig.json
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\bin\Debug\net8.0\Scoreboard.dll
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\bin\Debug\net8.0\Scoreboard.pdb
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\Scoreboard.GeneratedMSBuildEditorConfig.editorconfig
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\Scoreboard.AssemblyInfoInputs.cache
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\Scoreboard.AssemblyInfo.cs
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\Scoreboard.csproj.CoreCompileInputs.cache
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\Scoreboard.dll
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\refint\Scoreboard.dll
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\Scoreboard.pdb
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\Scoreboard.genruntimeconfig.cache
+F:\SNHU\GAM110 SME\Module 3\Scoreboard\obj\Debug\net8.0\ref\Scoreboard.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\Scoreboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\Scoreboard.AssemblyInfoInputs.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\Scoreboard.AssemblyInfo.cs
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\Scoreboard.csproj.CoreCompileInputs.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\Scoreboard.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\refint\Scoreboard.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\Scoreboard.pdb
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\bin\Debug\net8.0\Scoreboard.exe
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\bin\Debug\net8.0\Scoreboard.deps.json
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\bin\Debug\net8.0\Scoreboard.runtimeconfig.json
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\bin\Debug\net8.0\Scoreboard.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\bin\Debug\net8.0\Scoreboard.pdb
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\Scoreboard.genruntimeconfig.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Scoreboard\obj\Debug\net8.0\ref\Scoreboard.dll
