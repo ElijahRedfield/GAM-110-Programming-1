@@ -1,0 +1,29 @@
+/mnt/SNHU/Feedback/bin/Debug/net10.0/Feedback
+/mnt/SNHU/Feedback/bin/Debug/net10.0/Feedback.deps.json
+/mnt/SNHU/Feedback/bin/Debug/net10.0/Feedback.runtimeconfig.json
+/mnt/SNHU/Feedback/bin/Debug/net10.0/Feedback.dll
+/mnt/SNHU/Feedback/bin/Debug/net10.0/Feedback.pdb
+/mnt/SNHU/Feedback/obj/Debug/net10.0/Feedback.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/SNHU/Feedback/obj/Debug/net10.0/Feedback.AssemblyInfoInputs.cache
+/mnt/SNHU/Feedback/obj/Debug/net10.0/Feedback.AssemblyInfo.cs
+/mnt/SNHU/Feedback/obj/Debug/net10.0/Feedback.csproj.CoreCompileInputs.cache
+/mnt/SNHU/Feedback/obj/Debug/net10.0/Feedback.dll
+/mnt/SNHU/Feedback/obj/Debug/net10.0/refint/Feedback.dll
+/mnt/SNHU/Feedback/obj/Debug/net10.0/Feedback.pdb
+/mnt/SNHU/Feedback/obj/Debug/net10.0/Feedback.genruntimeconfig.cache
+/mnt/SNHU/Feedback/obj/Debug/net10.0/ref/Feedback.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\bin\Debug\net10.0\Feedback.exe
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\bin\Debug\net10.0\Feedback.deps.json
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\bin\Debug\net10.0\Feedback.runtimeconfig.json
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\bin\Debug\net10.0\Feedback.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\bin\Debug\net10.0\Feedback.pdb
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\Feedback.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\Feedback.AssemblyInfoInputs.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\Feedback.AssemblyInfo.cs
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\Feedback.csproj.CoreCompileInputs.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\Feedback.sourcelink.json
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\Feedback.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\refint\Feedback.dll
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\Feedback.pdb
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\Feedback.genruntimeconfig.cache
+C:\Users\ELIJAH\Desktop\C# Learning\Feedback\obj\Debug\net10.0\ref\Feedback.dll
